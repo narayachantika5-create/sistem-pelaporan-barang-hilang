@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Pelaporan Barang Hilang</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <main class="auth-page">
+    <div class="auth-shell">
+      <section class="auth-card" aria-labelledby="register-heading">
+        <div class="auth-brand">
+          <div class="brand-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+        </div>
+
+        <h1 id="register-heading" class="auth-title">Register</h1>
+        <p class="auth-subtitle">Buat akun baru untuk melaporkan atau mengklaim barang</p>
+
+        <div id="register-error" class="alert-error" role="alert"></div>
+
+        <form id="register-form" novalidate>
+          <div class="form-group">
+            <label for="nim">NIM</label>
+            <input
+              type="text"
+              id="nim"
+              name="nim"
+              class="form-control"
+              placeholder="Contoh: 230101001"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              class="form-control"
+              placeholder="Masukkan nama lengkap"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              class="form-control"
+              placeholder="Huruf/angka tanpa spasi"
+              autocomplete="username"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              class="form-control"
+              placeholder="Minimal 6 karakter"
+              autocomplete="new-password"
+              required
+            />
+          </div>
+
+          <button type="submit" id="register-submit" class="btn btn-primary auth-submit">
+            Register
+          </button>
+        </form>
+
+        <p class="auth-footer">
+          Sudah punya akun? <a href="index.html">Login di sini</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>
